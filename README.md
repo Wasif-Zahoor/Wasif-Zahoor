@@ -1,103 +1,176 @@
 <div align="center">
 
-# 👋 Hey, I'm Wasif Zahoor
+<img src="assets/header.svg" alt="Wasif Zahoor, AI Engineer. AI agents, LLM apps and automation, built in Python and shipped to production." width="100%"/>
 
-### 🤖 AI Engineer · Voice AI Specialist · LLM Systems Builder
+<a href="https://wasif-zahoor.github.io"><img src="https://img.shields.io/badge/Portfolio-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/wasif-zahoor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:wasifzahoor9@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
+<a href="https://www.loom.com/share/8176c42f84b24fcea8292f5b100212fc"><img src="https://img.shields.io/badge/Watch_a_demo-625DF5?style=for-the-badge&logo=loom&logoColor=FFFFFF" alt="Watch a demo"/></a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wasif-zahoor)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wasifzahoor9@gmail.com)
-[![Location](https://img.shields.io/badge/Islamabad,_Pakistan-00897B?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
-
----
-
-> *"Building intelligent systems that talk, think, and scale in production."*
+> *"Building AI agents, LLM apps and automation in Python that hold up in production."*
 
 </div>
 
----
-
 ## 🚀 About Me
 
-I'm an AI Engineer with a focus on **voice AI**, **LLM pipelines**, and **conversational systems**. I've shipped production-grade voice agents handling **100–130 calls/day per agent** with an **87% automation rate** in real healthcare environments — not just side projects.
+I'm an AI Engineer who builds **AI agents**, **LLM-powered apps** and **workflow automation**, from the model and tool layer to the dashboards and APIs around it. My work runs in production: voice and chat agents for clinics and patients, MCP tool servers, and automation for HR and patient intake.
 
-Currently pursuing my **MSCS @ SZABIST**, where my thesis dives into **emotion-driven adaptive NPC behavior** using EEG signals — because making NPCs actually *feel* things is a problem worth solving.
+I'm also doing my **MS in Computer Science at SZABIST**, with a thesis on emotion-driven game characters, and I teach the AI lab there as part-time Visiting Faculty.
 
-Also a **Visiting Lecturer** at SZABIST, teaching CS undergrads by day and breaking things in code by night.
+## 📊 Impact
 
----
+<img src="assets/impact.svg" alt="12+ live AI agents in US clinic front desks; 18+ healthcare APIs wired into agent tools; about 87% of patient calls handled with no staff; 84% intake agent success on real calls; 938 chatbot conversations, July to October 2026" width="100%"/>
 
-## 💼 Experience Highlights
+## 🛠️ Featured Projects
 
-### 🏥 MTBC CareCloud — Stratus AI Team *(AI Engineer | Aug 2025 – Apr 2026)*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Scale & Impact**
-| Metric | Result |
-|--------|--------|
-| 📞 Calls handled per agent/day | 100 – 130 |
-| ✅ Successful call automation rate | **87%** |
-| 🤖 Production voice agents deployed | 10 – 15 |
-| 🔗 API endpoints in single agent | 18+ |
+### [Sunrise Clinic Voice Receptionist](https://github.com/Wasif-Zahoor/sunrise-clinic-voice-agent)
+<sub>Open source</sub>
 
-**What I Built**
-- 🎙️ Designed & deployed **production-grade voice agents** for healthcare front-desk automation — handling scheduling, rescheduling, cancellations, patient verification, insurance workflows & demographic updates
-- 🔗 Built a **unified multi-agent system** combining appointment scheduling, prescription refills, lab status, referrals, insurance eligibility & callbacks into one seamless main menu agent
-- ⚙️ Led development of a complex **RMSM appointment agent** integrating 18+ API endpoints including insurance creation, eligibility checks & scheduling workflows
-- 🔄 Transitioned architecture from **ElevenLabs → LiveKit** for lower latency & more scalable real-time interactions
-- 🐍 Replaced n8n-based MCP server with a **custom Python orchestration system**, reducing third-party dependency & improving reliability
-- 📊 Built a **React dashboard** for real-time log monitoring, execution flow tracking, error detection & call transcriptions
-- 🏗️ Engineered backend services using **Python, FastAPI & Django** — including API development, token automation & webhook integrations
-- 📡 Integrated **SIP trunks, Twilio** & full inbound/outbound telephony systems
-- 🚀 Built real-time conversational AI pipelines using **Whisper STT → LLM → ElevenLabs/OpenAI TTS**
+A clinic voice agent where verification, booking and emergency handling run as **Python code before the LLM**, so the safety-critical parts are not prompts. **722 offline tests.**
 
----
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Deepgram-101010?style=flat-square&logo=deepgram&logoColor=13EF93" alt="Deepgram"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/>
+
+</td>
+<td width="50%" valign="top">
+
+### AI Operations Hub
+<sub>Private, in development</sub>
+
+Multi-agent system that finds roles, scores the match and tracks applications, with nothing sent without my approval.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=FFFFFF" alt="CrewAI"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=FFFFFF" alt="Streamlit"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Production Chat Agents
+<sub>Work project at PlacidWay, not public</sub>
+
+Two chat agents on **Dialogflow CX + Gemini 2.5 Flash** that answer from a custom **PHP** retrieval layer. **938 conversations** from Jul to Oct 2026.
+
+<img src="https://img.shields.io/badge/Dialogflow_CX-FF9800?style=flat-square&logo=dialogflow&logoColor=FFFFFF" alt="Dialogflow CX"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=FFFFFF" alt="Gemini"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP"/>
+
+</td>
+<td width="50%" valign="top">
+
+### MCP Tool Servers for AI Agents
+<sub>Work project at MTBC CareCloud, not public</sub>
+
+Replaced an unreliable n8n tool layer with **custom Python MCP servers** (Pydantic), giving the agents **18+ healthcare APIs**.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/MCP_Servers-1E40AF?style=flat-square" alt="MCP Servers"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=FFFFFF" alt="Pydantic"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Outbound Reminder Agent](https://github.com/Wasif-Zahoor/OutBound_Appointment_Agent-)
+<sub>Open source</sub>
+
+Staff start a call from a **React + FastAPI** dashboard, it rings the patient over **Twilio SIP**, and the agent confirms or cancels. [Watch the demo](https://www.loom.com/share/8176c42f84b24fcea8292f5b100212fc)
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit"/> <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square" alt="Twilio"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker"/>
+
+</td>
+<td width="50%" valign="top">
+
+### CV Screening Automation
+<sub>Work project at PlacidWay, not public</sub>
+
+An **n8n** workflow that screens incoming CVs for the HR team, part of the automation work alongside the chat and voice agents.
+
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=FFFFFF" alt="n8n"/>
+
+</td>
+</tr>
+</table>
+
+## 💼 Experience
+
+**🌍 PlacidWay** · AI Automation Engineer · *Apr 2026 – Oct 2026*
+
+- Built a patient-intake voice agent on **Dialogflow CX**, **Twilio Studio** and click-to-call that turns calls into CRM requests
+- Shipped two production chat agents and an **n8n** CV-screening workflow for HR
+
+**🏥 MTBC CareCloud, Stratus AI team** · AI Engineer · *Aug 2025 – Apr 2026* · Promoted from Junior AI Engineer
+
+- Designed and deployed **production AI agents** for US clinic front desks on **LiveKit** and **Twilio SIP**, integrating **18+ healthcare APIs**
+- Rebuilt the agents' tool layer as **custom Python MCP servers** after n8n downtime hurt reliability
+- Built a **React + FastAPI** dashboard for call logs and transcripts, shipped through **Azure CI/CD** with a UAT stage
+
+<details>
+<summary><b>How a voice agent call flows</b> (click to open)</summary>
+
+<br/>
+
+```
+📞 Patient calls  →  📡 Twilio SIP + LiveKit  →  🎧 Whisper (speech to text)
+   →  🧠 GPT-4o-mini + MCP tools (verify, insurance, book)  →  🔊 ElevenLabs / OpenAI voice
+   →  📊 Logged to the React + FastAPI dashboard
+```
+
+</details>
+
+**👨‍🏫 SZABIST** · Visiting Faculty, part-time · *Jan 2025 – now*
+
+- Teach the AI lab and the Computer Networks lab, and mentor final-year projects
+
+**🤖 Octaloop Technologies** · AI Developer Intern · *Jul 2024 – Aug 2024*
+
+- Python and Botpress chatbots with retrieval and booking flows, plus follow-ups automated in Zapier and Make.com
 
 ## ⚡ Tech Stack
 
-```
-🎙️  Voice AI     →   LiveKit · ElevenLabs · Whisper · OpenAI Realtime
-🧠  AI / ML      →   LLMs · NLP · RAG · Conversational AI · Multi-agent Systems
-🔧  Backend      →   Python · FastAPI · Django · REST APIs · Webhooks
-🗄️  Database     →   MySQL · Vector DBs
-🛠️  Tools        →   n8n · MCP Servers · Twilio · SIP Trunks · Docker
-⚛️  Frontend     →   React
-```
+| Area | Tools |
+|:--|:--|
+| **💻 Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript"/> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/> |
+| **🧠 AI and LLMs** | <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=FFFFFF" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Prompt_engineering-2563EB?style=flat-square" alt="Prompt engineering"/> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone"/> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=FFFFFF" alt="FAISS"/> |
+| **🤖 Agents and automation** | <img src="https://img.shields.io/badge/MCP_Servers-1E40AF?style=flat-square" alt="MCP Servers"/> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=FFFFFF" alt="CrewAI"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=FFFFFF" alt="n8n"/> <img src="https://img.shields.io/badge/Dialogflow_CX-FF9800?style=flat-square&logo=dialogflow&logoColor=FFFFFF" alt="Dialogflow CX"/> <img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=FFFFFF" alt="Zapier"/> <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=FFFFFF" alt="Make"/> <img src="https://img.shields.io/badge/Botpress-1E40AF?style=flat-square" alt="Botpress"/> |
+| **🎙️ Voice AI** | <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit"/> <img src="https://img.shields.io/badge/Twilio_SIP-F22F46?style=flat-square" alt="Twilio SIP"/> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper"/> <img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=FFFFFF" alt="ElevenLabs"/> <img src="https://img.shields.io/badge/Deepgram-101010?style=flat-square&logo=deepgram&logoColor=13EF93" alt="Deepgram"/> |
+| **⚙️ Backend and data** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=FFFFFF" alt="Django"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=FFFFFF" alt="Pydantic"/> <img src="https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square" alt="REST APIs"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/> |
+| **🖥️ Frontend** | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=FFFFFF" alt="Streamlit"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=FFFFFF" alt="CSS"/> |
+| **🚀 DevOps and tools** | <img src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker"/> <img src="https://img.shields.io/badge/Azure_CI%2FCD-0078D4?style=flat-square" alt="Azure CI/CD"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code"/> |
 
----
+## 🔬 Research
 
-## 🎓 Education & Research
+- **EDNBS, my MS thesis** *(in progress)*: game characters that feel, remember and change how they act, using OCC emotion appraisal, episodic memory and behaviour trees, informed by the GAMEEMO EEG dataset
+- **DASS-42 short-form screening**: cut the 42-question DASS questionnaire to a 12-question short form with scikit-learn, tested on 39,775 responses
 
-| Degree | Institution | Status |
-|--------|-------------|--------|
-| 🎓 MSCS — *Thesis: Emotion-driven Adaptive NPC Behavior (EEG + Game AI)* | SZABIST | In Progress |
-| 🎓 BS in Computer Science | SZABIST | 2021 – 2025 |
+## 🎓 Education
 
----
+| Degree | Institution | Years |
+|:--|:--|:--|
+| 🎓 MS Computer Science | SZABIST | 2025 – now |
+| 🎓 BS Computer Science | SZABIST | 2021 – 2025 |
+
+📜 **Training:** Building AI Voice Agents for Production (course) · HIPAA compliance training (CareCloud)
 
 ## 🏆 Highlights
 
-- ✅ **87%** call automation rate in a live production healthcare environment
-- 🥈 **2nd place** @ COMHEC IoT Competition (Smart City project)
-- 👨‍🏫 Teaching & mentoring CS undergrads as a Visiting Lecturer
-- 🧑‍💻 Mentored & led junior engineers in building AI voice agent systems
-
----
+- **2nd place** at the COMHEC competition with a Smart City Arduino project
+- Onboarded and mentored new engineers and final-year students
 
 ## 🔭 Currently Exploring
 
 `RAG Pipelines` · `Vector Databases` · `AWS Cloud` · `Emotion AI` · `Game AI`
 
----
-
 ## 🎮 Off The Clock
 
-Surviving apocalypses in **The Last of Us** & **Days Gone** — because someone has to.
-
----
+Surviving apocalypses in **The Last of Us**, **Days Gone** and **Dying Light**, and dying (a lot) in **Bloodborne** and **Elden Ring**, because someone has to. 🎮⚔️🧟
 
 <div align="center">
 
-*Open to exciting AI opportunities — let's build something that actually matters.*
+---
 
-📫 **wasifzahoor9@gmail.com** · 🔗 **[linkedin.com/in/wasif-zahoor](https://linkedin.com/in/wasif-zahoor)**
+**Let's build something that actually matters.** Open to AI Engineer roles, remote or in Islamabad and Rawalpindi.
+
+📫 **wasifzahoor9@gmail.com** · **[LinkedIn](https://linkedin.com/in/wasif-zahoor)** · **[Portfolio](https://wasif-zahoor.github.io)**
 
 </div>
