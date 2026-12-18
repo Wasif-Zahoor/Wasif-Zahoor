@@ -64,7 +64,7 @@ Two chat agents on **Dialogflow CX + Gemini 2.5 Flash** that answer from a custo
 
 Replaced an unreliable n8n tool layer with **custom Python MCP servers** (Pydantic), giving the agents **18+ healthcare APIs**.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/MCP_Servers-30363D?style=flat-square" alt="MCP Servers"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=FFFFFF" alt="Pydantic"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/MCP_Servers-7F1D1D?style=flat-square" alt="MCP Servers"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=FFFFFF" alt="Pydantic"/>
 
 </td>
 </tr>
@@ -81,12 +81,12 @@ Staff start a call from a **React + FastAPI** dashboard, it rings the patient ov
 </td>
 <td width="50%" valign="top">
 
-### CV Screening Automation
+### AI Hiring Pipeline
 <sub>Work project at PlacidWay, not public</sub>
 
-An **n8n** workflow that screens incoming CVs for the HR team, part of the automation work alongside the chat and voice agents.
+An **n8n** workflow that runs the whole hiring process for HR. Each CV emailed to the HR inbox in Outlook goes through an **ATS scoring tool** connected to n8n, and an AI agent adds the score, a short summary and key points to an Excel sheet. Confirmation mails go to the candidate and HR. Shortlisted candidates get a Google Form, then interviews, then an **onboarding form**.
 
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=FFFFFF" alt="n8n"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=FFFFFF" alt="n8n"/> <img src="https://img.shields.io/badge/Outlook-0078D4?style=flat-square" alt="Outlook"/> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/> <img src="https://img.shields.io/badge/Google_Forms-7248B9?style=flat-square&logo=googleforms&logoColor=FFFFFF" alt="Google Forms"/> <img src="https://img.shields.io/badge/Google_Docs-4285F4?style=flat-square&logo=googledocs&logoColor=FFFFFF" alt="Google Docs"/>
 
 </td>
 </tr>
@@ -97,7 +97,7 @@ An **n8n** workflow that screens incoming CVs for the HR team, part of the autom
 **🌍 PlacidWay** · AI Automation Engineer · *Apr 2026 – Oct 2026*
 
 - Built a patient-intake voice agent on **Dialogflow CX**, **Twilio Studio** and click-to-call that turns calls into CRM requests
-- Shipped two production chat agents and an **n8n** CV-screening workflow for HR
+- Shipped two production chat agents, and an **n8n** hiring pipeline for HR that ranks CVs with ATS scores and runs candidates through to onboarding
 
 **🏥 MTBC CareCloud, Stratus AI team** · AI Engineer · *Aug 2025 – Apr 2026* · Promoted from Junior AI Engineer
 
@@ -131,10 +131,10 @@ An **n8n** workflow that screens incoming CVs for the HR team, part of the autom
 | Area | Tools |
 |:--|:--|
 | **💻 Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python"/> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000" alt="JavaScript"/> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL"/> |
-| **🧠 AI and LLMs** | <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=FFFFFF" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Prompt_engineering-30363D?style=flat-square" alt="Prompt engineering"/> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone"/> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=FFFFFF" alt="FAISS"/> |
-| **🤖 Agents and automation** | <img src="https://img.shields.io/badge/MCP_Servers-30363D?style=flat-square" alt="MCP Servers"/> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=FFFFFF" alt="CrewAI"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=FFFFFF" alt="n8n"/> <img src="https://img.shields.io/badge/Dialogflow_CX-FF9800?style=flat-square&logo=dialogflow&logoColor=FFFFFF" alt="Dialogflow CX"/> <img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=FFFFFF" alt="Zapier"/> <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=FFFFFF" alt="Make"/> <img src="https://img.shields.io/badge/Botpress-30363D?style=flat-square" alt="Botpress"/> |
+| **🧠 AI and LLMs** | <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square" alt="OpenAI"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=FFFFFF" alt="Gemini"/> <img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/> <img src="https://img.shields.io/badge/Prompt_engineering-7F1D1D?style=flat-square" alt="Prompt engineering"/> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone"/> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=FFFFFF" alt="FAISS"/> |
+| **🤖 Agents and automation** | <img src="https://img.shields.io/badge/MCP_Servers-7F1D1D?style=flat-square" alt="MCP Servers"/> <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=FFFFFF" alt="CrewAI"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=FFFFFF" alt="n8n"/> <img src="https://img.shields.io/badge/Dialogflow_CX-FF9800?style=flat-square&logo=dialogflow&logoColor=FFFFFF" alt="Dialogflow CX"/> <img src="https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=FFFFFF" alt="Zapier"/> <img src="https://img.shields.io/badge/Make-6D00CC?style=flat-square&logo=make&logoColor=FFFFFF" alt="Make"/> <img src="https://img.shields.io/badge/Botpress-7F1D1D?style=flat-square" alt="Botpress"/> |
 | **🎙️ Voice AI** | <img src="https://img.shields.io/badge/LiveKit-1F1F1F?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit"/> <img src="https://img.shields.io/badge/Twilio_SIP-F22F46?style=flat-square" alt="Twilio SIP"/> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square" alt="Whisper"/> <img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=FFFFFF" alt="ElevenLabs"/> <img src="https://img.shields.io/badge/Deepgram-101010?style=flat-square&logo=deepgram&logoColor=13EF93" alt="Deepgram"/> |
-| **⚙️ Backend and data** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=FFFFFF" alt="Django"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=FFFFFF" alt="Pydantic"/> <img src="https://img.shields.io/badge/REST_APIs-30363D?style=flat-square" alt="REST APIs"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/> |
+| **⚙️ Backend and data** | <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=FFFFFF" alt="FastAPI"/> <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=FFFFFF" alt="Django"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=FFFFFF" alt="Pydantic"/> <img src="https://img.shields.io/badge/REST_APIs-7F1D1D?style=flat-square" alt="REST APIs"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/> |
 | **🖥️ Frontend** | <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=FFFFFF" alt="Streamlit"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=FFFFFF" alt="CSS"/> |
 | **🚀 DevOps and tools** | <img src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&logo=docker&logoColor=FFFFFF" alt="Docker"/> <img src="https://img.shields.io/badge/Azure_CI%2FCD-0078D4?style=flat-square" alt="Azure CI/CD"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square" alt="VS Code"/> |
 
