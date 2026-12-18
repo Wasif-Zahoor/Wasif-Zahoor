@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Wasif Zahoor, AI Engineer. AI agents, LLM apps and automation, built in Python and shipped to production." width="100%"/>
+<img src="assets/header.svg?v=red1" alt="Wasif Zahoor, AI Engineer. AI agents, LLM apps and automation, built in Python and shipped to production." width="100%"/>
 
-<a href="https://wasif-zahoor.github.io"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/wasif-zahoor"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge" alt="LinkedIn"/></a>
-<a href="mailto:wasifzahoor9@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
-<a href="https://www.loom.com/share/8176c42f84b24fcea8292f5b100212fc"><img src="https://img.shields.io/badge/Watch_a_demo-0D1117?style=for-the-badge&logo=loom&logoColor=FFFFFF" alt="Watch a demo"/></a>
+<a href="https://wasif-zahoor.github.io"><img src="https://img.shields.io/badge/Portfolio-B91C1C?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/wasif-zahoor"><img src="https://img.shields.io/badge/LinkedIn-B91C1C?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="mailto:wasifzahoor9@gmail.com"><img src="https://img.shields.io/badge/Email-B91C1C?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email"/></a>
+<a href="https://www.loom.com/share/8176c42f84b24fcea8292f5b100212fc"><img src="https://img.shields.io/badge/Watch_a_demo-B91C1C?style=for-the-badge&logo=loom&logoColor=FFFFFF" alt="Watch a demo"/></a>
 
 > *"Building AI agents, LLM apps and automation in Python that hold up in production."*
 
@@ -19,7 +19,7 @@ I'm also doing my **MS in Computer Science at SZABIST**, with a thesis on emotio
 
 ## 📊 Impact
 
-<img src="assets/impact.svg" alt="12+ live AI agents in US clinic front desks; 18+ healthcare APIs wired into agent tools; about 87% of patient calls handled with no staff; 84% intake agent success on real calls; 938 chatbot conversations, July to October 2026" width="100%"/>
+<img src="assets/impact.svg?v=red1" alt="12+ live AI agents in US clinic front desks; 18+ healthcare APIs wired into agent tools; about 87% of patient calls handled with no staff; 84% intake agent success on real calls; 938 chatbot conversations, July to October 2026" width="100%"/>
 
 ## 🛠️ Featured Projects
 
